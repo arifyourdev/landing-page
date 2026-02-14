@@ -1,0 +1,11 @@
+You are building a simplified version of an order processing system for an e-commerce platform. The system must handle high traffic, asynchronous processing and real-time ui updates.
+ 
+Build a react application that allows users to -
+-> place an order by submitting :userid, productid, quantity
+-> View : order status (pending, processing, completed, failed), live updates when order status changes (without page refresh)
+->  display last 20 orders with pagination/ infinite scroll
+ 
+Build backend application in nodejs that :
+-> exposes rest apis : create a new order POST /orders ->, fetch user orders GET /orders?userid=, validate input order data
+ 
+Use rabbitmq and mongodb 

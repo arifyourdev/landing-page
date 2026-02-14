@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aira Ambassador Program</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          animation: {
+            fade: 'fadeIn 1s ease-out',
+            float: 'float 6s ease-in-out infinite',
+          },
+          keyframes: {
+            fadeIn: {
+              '0%': { opacity: '0', transform: 'translateY(20px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' },
+            },
+            float: {
+              '0%, 100%': { transform: 'translateY(0)' },
+              '50%': { transform: 'translateY(-10px)' },
+            },
+          },
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-gradient-to-br from-pink-50 via-white to-purple-50 text-gray-800">
+
+  <!-- Hero Section -->
+  <section class="min-h-screen flex items-center justify-center px-6">
+    <div class="max-w-5xl text-center animate-fade">
+      <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6">
+        Turn Your Content Into <span class="text-pink-600">Recurring Income</span>.
+        <br />Help Build the Future of Dating with <span class="text-purple-600">Aira</span>.
+      </h1>
+      <p class="text-lg md:text-xl text-gray-600 mb-10 max-w-3xl mx-auto">
+        Aira is the UK’s first AI-powered dating app that matches on psychology, lifestyle, <br class="hidden md:block" />
+        and attractiveness — and acts as your dating wingman or wingwoman.
+      </p>
+      <a href="#apply" class="inline-block bg-pink-600 hover:bg-pink-700 text-white font-semibold px-10 py-4 rounded-full shadow-lg transition transform hover:scale-105">
+        Apply Now
+      </a>
+    </div>
+  </section>
+
+  <!-- Why Aira Exists -->
+  <section class="py-20 px-6">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+      <div class="animate-fade">
+        <h2 class="text-3xl md:text-4xl font-bold mb-6">Why Aira Exists</h2>
+        <p class="text-gray-600 text-lg mb-4">Dating apps are broken. Your audience knows it.</p>
+        <p class="text-gray-600 mb-4">No more awkward first messages. No more fake profiles. No more guessing who you’ll actually connect with.</p>
+        <p class="font-semibold text-gray-800">Aira is your AI dating best friend — from match to date.</p>
+      </div>
+      <div class="flex justify-center animate-float">
+        <div class="bg-white rounded-2xl shadow-xl p-8 max-w-sm">
+          <p class="text-pink-600 font-bold text-xl">AI-Powered Matching</p>
+          <p class="text-gray-600 mt-2">Psychology. Lifestyle. Attraction.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Become Ambassador -->
+  <section class="py-20 bg-white px-6">
+    <div class="max-w-6xl mx-auto text-center">
+      <h2 class="text-3xl md:text-4xl font-bold mb-12">Why Become an Aira Ambassador?</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="p-8 rounded-2xl shadow-md hover:shadow-xl transition animate-fade">
+          <h3 class="font-bold text-xl mb-2">💸 Recurring Income</h3>
+          <p>Earn £1 per paid subscriber, every month (up to 3 months).</p>
+        </div>
+        <div class="p-8 rounded-2xl shadow-md hover:shadow-xl transition animate-fade">
+          <h3 class="font-bold text-xl mb-2">🚀 Early Access</h3>
+          <p>Be part of a category-defining dating app before the masses.</p>
+        </div>
+        <div class="p-8 rounded-2xl shadow-md hover:shadow-xl transition animate-fade">
+          <h3 class="font-bold text-xl mb-2">🎁 Big Rewards</h3>
+          <p>Win MacBooks, luxury getaways, and exclusive prizes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Who It's For -->
+  <section class="py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Who This Is Perfect For</h2>
+      <div class="grid md:grid-cols-2 gap-6 text-lg">
+        <ul class="space-y-4">
+          <li>✔ TikTok & Instagram creators</li>
+          <li>✔ Dating, lifestyle & confidence creators</li>
+        </ul>
+        <ul class="space-y-4">
+          <li>✔ UGC creators (no big following needed)</li>
+          <li>✔ Anyone with an engaged audience who hates modern dating</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="py-20 bg-gradient-to-r from-pink-600 to-purple-600 text-white px-6">
+    <div class="max-w-6xl mx-auto text-center">
+      <h2 class="text-3xl md:text-4xl font-bold mb-12">How It Works</h2>
+      <div class="grid md:grid-cols-4 gap-8">
+        <div class="font-semibold">1. Apply to the program</div>
+        <div class="font-semibold">2. Get your referral code</div>
+        <div class="font-semibold">3. Share authentically</div>
+        <div class="font-semibold">4. Earn monthly income</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lead Capture -->
+  <section id="apply" class="py-24 px-6">
+    <div class="max-w-xl mx-auto bg-white rounded-3xl shadow-2xl p-10 animate-fade">
+      <h2 class="text-3xl font-bold text-center mb-8">Apply to Become an Ambassador</h2>
+      <form class="space-y-4">
+        <input type="text" placeholder="Full Name" class="w-full border rounded-lg px-4 py-3" />
+        <input type="email" placeholder="Email Address" class="w-full border rounded-lg px-4 py-3" />
+        <input type="tel" placeholder="Phone Number" class="w-full border rounded-lg px-4 py-3" />
+        <input type="text" placeholder="Social Media Handle(s)" class="w-full border rounded-lg px-4 py-3" />
+        <button type="submit" class="w-full bg-pink-600 hover:bg-pink-700 text-white font-semibold py-4 rounded-full transition">
+          Apply Now
+        </button>
+      </form>
+      <p class="text-center text-sm text-gray-500 mt-4">Be early. Build with us.</p>
+    </div>
+  </section>
+
+</body>
+</html>

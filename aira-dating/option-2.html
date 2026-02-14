@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html class="no-js" lang="ZXX">
+<meta http-equiv="content-type" content="text/html;charset=utf-8" />
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <!-- <meta name="thumbnail" content="assets/images/eduna-page-thumbnail.html" /> -->
+    <meta name="description" content="Aira" />
+    <meta name="keywords" content=" " />
+    <meta name="author" content="" />
+
+    <title>Aira Waitlist</title>
+    <!-- <link rel="shortcut icon" href="assets/images/favicon.svg" /> -->
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="assets/plugins/css/bootstrap.min.css" />
+    <!-- Animate CSS -->
+    <link rel="stylesheet" href="assets/plugins/css/animate.min.css" />
+    <!-- Owl Carousel CSS -->
+    <link rel="stylesheet" href="assets/plugins/css/owl.carousel.min.css" />
+    <!-- Swiper Slider CSS -->
+    <link rel="stylesheet" href="assets/plugins/css/swiper-bundle.min.css" />
+    <!-- Maginific Popup CSS -->
+    <link rel="stylesheet" href="assets/plugins/css/maginific-popup.min.css" />
+    <!-- Nice Select CSS -->
+    <link rel="stylesheet" href="assets/plugins/css/nice-select.min.css" />
+    <!-- Icofont -->
+    <link rel="stylesheet" href="assets/plugins/css/icofont.css" />
+    <!-- Uicons -->
+    <link rel="stylesheet" href="assets/plugins/css/uicons.css" />
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<style>
+    .ed-category__wrapper {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .section-bg.hero-bg {
+        padding-top: 7px;
+    }
+
+    .ed-why-choose {
+        padding-bottom: 44px;
+    }
+
+    a:hover,
+    a:focus,
+    a:active {
+        color: #fff;
+    }
+
+    @media only screen and (max-width: 767px) {
+        .ed-category__wrapper {
+            grid-template-columns: repeat(1, 1fr) !important;
+        }
+    }
+
+    .section-bg.hero-bg {
+        padding-top: 32px;
+    }
+
+    .ed-category__card {
+        display: block;
+        text-align: center;
+        gap: 24px;
+        border-radius: 10px;
+        background: var(--ed-white-color);
+        padding: 50px;
+        transition: all 0.4s ease;
+        box-shadow: 0px 12px 24px 0px rgba(44, 44, 84, 0.08);
+        background: #efebe61f;
+    }
+
+    .ed-category__icon {
+        margin: auto;
+        margin-bottom: 20px;
+    }
+
+    .section-gap {
+        padding: 60px 0px;
+    }
+
+    .ed-category__wrapper {
+        margin-top: 5px;
+    }
+
+    .header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 80px;
+        padding: 0 40px;
+    }
+
+    .ed-hero {
+        background: #7a45ee;
+    }
+
+    .ed-hero__content-title {
+        color: #fff !important;
+        font-size: 65px;
+    }
+
+    .ed-hero__content-text {
+        color: #fff !important;
+    }
+
+    .ed-hero__btn.header-btn {
+        margin-top: 0px;
+    }
+
+    .section-bg.hero-bg {
+        padding-top: 0px;
+    }
+
+    .ed-category__icon {
+        width: 250px;
+        height: 250px;
+        border-radius: 100%;
+        text-align: center;
+        line-height: 72px;
+        align-items: center;
+        display: flex;
+    }
+
+    .ed-category__wrappers {
+
+        display: flex;
+        justify-content: space-around;
+    }
+
+    .ed-category__infos h4 {
+        font-size: 25px;
+        color: #000;
+    }
+
+    .ed-category__wrappers .card-pb {
+        width: 33%;
+    }
+
+    @media only screen and (max-width: 767px) {
+        .ed-hero {
+            padding-top: 12px;
+        }
+
+        .header {
+            padding: 0 15px;
+        }
+
+        .ed-btn {
+            padding: 16px 59px 16px 15px;
+        }
+
+        .ed-category__wrappers {
+
+            display: block;
+        }
+
+        .ed-category__wrappers .card-pb {
+            width: 100%;
+        }
+
+        .card-pb {
+            margin-bottom: 40px;
+        }
+    }
+
+    .ed-btn {
+
+        background: #7a45ee;
+        border: 1px solid #fff;
+    }
+
+    .ed-btn:hover {
+        background: #612bb7;
+
+    }
+
+    .ed-hero__content-title,
+    .ed-section-head__title,
+    .ed-contact__form-big-title {
+
+        color: #7a45ee;
+    }
+
+    .ed-hero__content-text {
+        color: #834aa8;
+    }
+
+    .ed-hero__content-title {
+        margin-bottom: 23px;
+    }
+
+    .ed-category__info h4 {
+
+        color: #7a45ee;
+    }
+
+    .nice-select {
+        width: 100%;
+        border: 0;
+        border-bottom: 1px solid #eee;
+        border-radius: 0;
+        padding-left: 4px;
+    }
+
+    .ed-about__features-list.two li {
+        margin-bottom: 15px;
+    }
+
+    .error {
+        color: red;
+        font-size: 13px;
+        margin-top: 4px;
+    }
+
+    .success-message {
+        background: #d4edda;
+        color: #155724;
+        padding: 10px;
+        margin-bottom: 15px;
+        display: none;
+        border-radius: 4px;
+    }
+
+    input.error-border {
+        border: 1px solid red;
+    }
+
+    button:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+    }
+</style>
+
+<body class="element-wrapper">
+
+
+
+    <div id="smooth-wrapper">
+        <div id="smooth-content">
+            <main>
+                <header class="header">
+                    <div>
+                        <a href="">
+                            <img src="https://res.cloudinary.com/dqqfisfji/image/upload/v1770392296/logo_rpc113.png"
+                                alt="">
+                        </a>
+                    </div>
+                    <div>
+                        <div class="ed-hero__btn header-btn">
+                            <a href="#apply-form" class="ed-btn apply-scroll">Apply Now<i
+                                    class="fi fi-rr-arrow-small-right"></i></a>
+                        </div>
+                    </div>
+                </header>
+                <div class="section-bg hero-bg background-image"
+                    style="background-image: url('assets/images/hero/home-1/hero-bg.pngs')">
+                    <!-- Start Hero Area -->
+                    <section class="ed-hero">
+                        <div class="container ed-container-expand">
+
+                            <div class="row align-items-center">
+                                <div class="col-lg-6 col-12">
+                                    <!-- Hero Content -->
+                                    <div class="ed-hero__content">
+                                        <h1 class="ed-hero__content-title ed-split-text left">
+                                            Early Access <br>
+                                            Giveaways & Offers <br>
+                                            Only 5,000 Spaces Available
+
+                                        </h1>
+                                        <p class="ed-hero__content-text">
+                                            The UK’s first AI-powered dating app matching you on psychology, lifestyle,
+                                            and real attraction — and helping you turn matches into dates.
+
+                                        </p>
+                                        <div class="ed-hero__btn">
+                                            <a href="#apply-form" class="ed-btn apply-scroll">Apply Now<i
+                                                    class="fi fi-rr-arrow-small-right"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-12">
+                                    <!-- Hero Image -->
+                                    <div class="ed-hero__image">
+                                        <img src="https://res.cloudinary.com/dqqfisfji/image/upload/v1770718880/ChatGPT_Image_Feb_10_2026_03_51_09_PM_ufvjgz.png"
+                                            alt="hero-img" />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- End Hero Area -->
+                </div>
+
+
+                <div class="section-bg background-image"
+                    style="background-image: url('assets/images/section-bg-1.png');">
+                    <!-- Start About Area -->
+                    <section class="ed-about section-gap position-relative">
+                        <div class="container ed-container">
+                            <div class="row align-items-center">
+                                <div class="col-lg-6 col-12">
+                                    <!-- About Images  -->
+                                    <div class="ed-about__images">
+                                        <div class="ed-about__main-img">
+                                            <img src="https://res.cloudinary.com/dqqfisfji/image/upload/v1770839565/ChatGPT_Image_Feb_12_2026_01_16_57_AM_gfh5qb.png"
+                                                alt="about-img" />
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-12 order-class">
+                                    <!-- About Content  -->
+                                    <div class="ed-about__content">
+                                        <div class="ed-section-head">
+                                            <span class="ed-section-head__sm-title">AIRA</span>
+                                            <h3 class="ed-section-head__title ed-split-text left"
+                                                style="font-size: 34px;line-height: 36px;">
+                                                The Problem With Dating Apps
+
+                                            </h3>
+                                            <!-- <p class="ed-section-head__text">
+                                               Modern dating apps promise connection — but most people end up frustrated, drained, and stuck in endless loops.
+                                             </p> -->
+                                        </div>
+                                        <div class="ed-about__feature">
+                                            <ul class="ed-about__features-list two">
+                                                <li>
+                                                    <span>
+                                                        <svg style="position: relative; top: 2px;"
+                                                            xmlns="http://www.w3.org/2000/svg" width="22" height="22"
+                                                            viewBox="0 0 24 24">
+                                                            <g fill="none" fill-rule="evenodd">
+                                                                <path
+                                                                    d="m12.594 23.258l-.012.002l-.071.035l-.02.004l-.014-.004l-.071-.036q-.016-.004-.024.006l-.004.01l-.017.428l.005.02l.01.013l.104.074l.015.004l.012-.004l.104-.074l.012-.016l.004-.017l-.017-.427q-.004-.016-.016-.018m.264-.113l-.014.002l-.184.093l-.01.01l-.003.011l.018.43l.005.012l.008.008l.201.092q.019.005.029-.008l.004-.014l-.034-.614q-.005-.019-.02-.022m-.715.002a.02.02 0 0 0-.027.006l-.006.014l-.034.614q.001.018.017.024l.015-.002l.201-.093l.01-.008l.003-.011l.018-.43l-.003-.012l-.01-.01z" />
+                                                                <path fill="#834aa8"
+                                                                    d="M19.495 3.133a1 1 0 0 1 1.352.309l.99 1.51a1 1 0 0 1-.155 1.279l-.003.004l-.014.013l-.057.053l-.225.215a84 84 0 0 0-3.62 3.736c-2.197 2.416-4.806 5.578-6.562 8.646c-.49.856-1.687 1.04-2.397.301l-6.485-6.738a1 1 0 0 1 .051-1.436l1.96-1.768A1 1 0 0 1 5.6 9.2l3.309 2.481c5.169-5.097 8.1-7.053 10.586-8.548" />
+                                                            </g>
+                                                        </svg>
+                                                    </span>
+                                                    You don’t know if you’ll actually be attracted to someone until it’s
+                                                    too late
+                                                </li>
+                                                <li>
+                                                    <span>
+                                                        <svg style="position: relative; top: 2px;"
+                                                            xmlns="http://www.w3.org/2000/svg" width="22" height="22"
+                                                            viewBox="0 0 24 24">
+                                                            <g fill="none" fill-rule="evenodd">
+                                                                <path
+                                                                    d="m12.594 23.258l-.012.002l-.071.035l-.02.004l-.014-.004l-.071-.036q-.016-.004-.024.006l-.004.01l-.017.428l.005.02l.01.013l.104.074l.015.004l.012-.004l.104-.074l.012-.016l.004-.017l-.017-.427q-.004-.016-.016-.018m.264-.113l-.014.002l-.184.093l-.01.01l-.003.011l.018.43l.005.012l.008.008l.201.092q.019.005.029-.008l.004-.014l-.034-.614q-.005-.019-.02-.022m-.715.002a.02.02 0 0 0-.027.006l-.006.014l-.034.614q.001.018.017.024l.015-.002l.201-.093l.01-.008l.003-.011l.018-.43l-.003-.012l-.01-.01z" />
+                                                                <path fill="#834aa8"
+                                                                    d="M19.495 3.133a1 1 0 0 1 1.352.309l.99 1.51a1 1 0 0 1-.155 1.279l-.003.004l-.014.013l-.057.053l-.225.215a84 84 0 0 0-3.62 3.736c-2.197 2.416-4.806 5.578-6.562 8.646c-.49.856-1.687 1.04-2.397.301l-6.485-6.738a1 1 0 0 1 .051-1.436l1.96-1.768A1 1 0 0 1 5.6 9.2l3.309 2.481c5.169-5.097 8.1-7.053 10.586-8.548" />
+                                                            </g>
+                                                        </svg>
+                                                    </span>
+                                                    You can’t trust profiles — fake accounts and catfishing are
+                                                    everywhere
+                                                </li>
+                                                <li>
+                                                    <span>
+                                                        <svg style="position: relative; top: 2px;"
+                                                            xmlns="http://www.w3.org/2000/svg" width="22" height="22"
+                                                            viewBox="0 0 24 24">
+                                                            <g fill="none" fill-rule="evenodd">
+                                                                <path
+                                                                    d="m12.594 23.258l-.012.002l-.071.035l-.02.004l-.014-.004l-.071-.036q-.016-.004-.024.006l-.004.01l-.017.428l.005.02l.01.013l.104.074l.015.004l.012-.004l.104-.074l.012-.016l.004-.017l-.017-.427q-.004-.016-.016-.018m.264-.113l-.014.002l-.184.093l-.01.01l-.003.011l.018.43l.005.012l.008.008l.201.092q.019.005.029-.008l.004-.014l-.034-.614q-.005-.019-.02-.022m-.715.002a.02.02 0 0 0-.027.006l-.006.014l-.034.614q.001.018.017.024l.015-.002l.201-.093l.01-.008l.003-.011l.018-.43l-.003-.012l-.01-.01z" />
+                                                                <path fill="#834aa8"
+                                                                    d="M19.495 3.133a1 1 0 0 1 1.352.309l.99 1.51a1 1 0 0 1-.155 1.279l-.003.004l-.014.013l-.057.053l-.225.215a84 84 0 0 0-3.62 3.736c-2.197 2.416-4.806 5.578-6.562 8.646c-.49.856-1.687 1.04-2.397.301l-6.485-6.738a1 1 0 0 1 .051-1.436l1.96-1.768A1 1 0 0 1 5.6 9.2l3.309 2.481c5.169-5.097 8.1-7.053 10.586-8.548" />
+                                                            </g>
+                                                        </svg>
+                                                    </span>
+                                                    Finding someone turns into endless, mind-numbing swiping
+                                                </li>
+                                                <li>
+                                                    <span>
+                                                        <svg style="position: relative; top: 2px;"
+                                                            xmlns="http://www.w3.org/2000/svg" width="22" height="22"
+                                                            viewBox="0 0 24 24">
+                                                            <g fill="none" fill-rule="evenodd">
+                                                                <path
+                                                                    d="m12.594 23.258l-.012.002l-.071.035l-.02.004l-.014-.004l-.071-.036q-.016-.004-.024.006l-.004.01l-.017.428l.005.02l.01.013l.104.074l.015.004l.012-.004l.104-.074l.012-.016l.004-.017l-.017-.427q-.004-.016-.016-.018m.264-.113l-.014.002l-.184.093l-.01.01l-.003.011l.018.43l.005.012l.008.008l.201.092q.019.005.029-.008l.004-.014l-.034-.614q-.005-.019-.02-.022m-.715.002a.02.02 0 0 0-.027.006l-.006.014l-.034.614q.001.018.017.024l.015-.002l.201-.093l.01-.008l.003-.011l.018-.43l-.003-.012l-.01-.01z" />
+                                                                <path fill="#834aa8"
+                                                                    d="M19.495 3.133a1 1 0 0 1 1.352.309l.99 1.51a1 1 0 0 1-.155 1.279l-.003.004l-.014.013l-.057.053l-.225.215a84 84 0 0 0-3.62 3.736c-2.197 2.416-4.806 5.578-6.562 8.646c-.49.856-1.687 1.04-2.397.301l-6.485-6.738a1 1 0 0 1 .051-1.436l1.96-1.768A1 1 0 0 1 5.6 9.2l3.309 2.481c5.169-5.097 8.1-7.053 10.586-8.548" />
+                                                            </g>
+                                                        </svg>
+                                                    </span>
+                                                    Apps don’t help you with what to say or do next
+                                                </li>
+                                                <li>
+                                                    <span>
+                                                        <svg style="position: relative; top: 2px;"
+                                                            xmlns="http://www.w3.org/2000/svg" width="22" height="22"
+                                                            viewBox="0 0 24 24">
+                                                            <g fill="none" fill-rule="evenodd">
+                                                                <path
+                                                                    d="m12.594 23.258l-.012.002l-.071.035l-.02.004l-.014-.004l-.071-.036q-.016-.004-.024.006l-.004.01l-.017.428l.005.02l.01.013l.104.074l.015.004l.012-.004l.104-.074l.012-.016l.004-.017l-.017-.427q-.004-.016-.016-.018m.264-.113l-.014.002l-.184.093l-.01.01l-.003.011l.018.43l.005.012l.008.008l.201.092q.019.005.029-.008l.004-.014l-.034-.614q-.005-.019-.02-.022m-.715.002a.02.02 0 0 0-.027.006l-.006.014l-.034.614q.001.018.017.024l.015-.002l.201-.093l.01-.008l.003-.011l.018-.43l-.003-.012l-.01-.01z" />
+                                                                <path fill="#834aa8"
+                                                                    d="M19.495 3.133a1 1 0 0 1 1.352.309l.99 1.51a1 1 0 0 1-.155 1.279l-.003.004l-.014.013l-.057.053l-.225.215a84 84 0 0 0-3.62 3.736c-2.197 2.416-4.806 5.578-6.562 8.646c-.49.856-1.687 1.04-2.397.301l-6.485-6.738a1 1 0 0 1 .051-1.436l1.96-1.768A1 1 0 0 1 5.6 9.2l3.309 2.481c5.169-5.097 8.1-7.053 10.586-8.548" />
+                                                            </g>
+                                                        </svg>
+                                                    </span>
+                                                    Starting a conversation feels awkward and forced
+                                                </li>
+                                                <li>
+                                                    <span>
+                                                        <svg style="position: relative; top: 2px;"
+                                                            xmlns="http://www.w3.org/2000/svg" width="22" height="22"
+                                                            viewBox="0 0 24 24">
+                                                            <g fill="none" fill-rule="evenodd">
+                                                                <path
+                                                                    d="m12.594 23.258l-.012.002l-.071.035l-.02.004l-.014-.004l-.071-.036q-.016-.004-.024.006l-.004.01l-.017.428l.005.02l.01.013l.104.074l.015.004l.012-.004l.104-.074l.012-.016l.004-.017l-.017-.427q-.004-.016-.016-.018m.264-.113l-.014.002l-.184.093l-.01.01l-.003.011l.018.43l.005.012l.008.008l.201.092q.019.005.029-.008l.004-.014l-.034-.614q-.005-.019-.02-.022m-.715.002a.02.02 0 0 0-.027.006l-.006.014l-.034.614q.001.018.017.024l.015-.002l.201-.093l.01-.008l.003-.011l.018-.43l-.003-.012l-.01-.01z" />
+                                                                <path fill="#834aa8"
+                                                                    d="M19.495 3.133a1 1 0 0 1 1.352.309l.99 1.51a1 1 0 0 1-.155 1.279l-.003.004l-.014.013l-.057.053l-.225.215a84 84 0 0 0-3.62 3.736c-2.197 2.416-4.806 5.578-6.562 8.646c-.49.856-1.687 1.04-2.397.301l-6.485-6.738a1 1 0 0 1 .051-1.436l1.96-1.768A1 1 0 0 1 5.6 9.2l3.309 2.481c5.169-5.097 8.1-7.053 10.586-8.548" />
+                                                            </g>
+                                                        </svg>
+                                                    </span>
+                                                    Most intros go nowhere and die instantly
+                                                </li>
+                                                <li>
+                                                    <span>
+                                                        <svg style="position: relative; top: 2px;"
+                                                            xmlns="http://www.w3.org/2000/svg" width="22" height="22"
+                                                            viewBox="0 0 24 24">
+                                                            <g fill="none" fill-rule="evenodd">
+                                                                <path
+                                                                    d="m12.594 23.258l-.012.002l-.071.035l-.02.004l-.014-.004l-.071-.036q-.016-.004-.024.006l-.004.01l-.017.428l.005.02l.01.013l.104.074l.015.004l.012-.004l.104-.074l.012-.016l.004-.017l-.017-.427q-.004-.016-.016-.018m.264-.113l-.014.002l-.184.093l-.01.01l-.003.011l.018.43l.005.012l.008.008l.201.092q.019.005.029-.008l.004-.014l-.034-.614q-.005-.019-.02-.022m-.715.002a.02.02 0 0 0-.027.006l-.006.014l-.034.614q.001.018.017.024l.015-.002l.201-.093l.01-.008l.003-.011l.018-.43l-.003-.012l-.01-.01z" />
+                                                                <path fill="#834aa8"
+                                                                    d="M19.495 3.133a1 1 0 0 1 1.352.309l.99 1.51a1 1 0 0 1-.155 1.279l-.003.004l-.014.013l-.057.053l-.225.215a84 84 0 0 0-3.62 3.736c-2.197 2.416-4.806 5.578-6.562 8.646c-.49.856-1.687 1.04-2.397.301l-6.485-6.738a1 1 0 0 1 .051-1.436l1.96-1.768A1 1 0 0 1 5.6 9.2l3.309 2.481c5.169-5.097 8.1-7.053 10.586-8.548" />
+                                                            </g>
+                                                        </svg>
+                                                    </span>
+                                                    Apps just show profiles — they don’t genuinely understand or match
+                                                    people
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </section>
+                    <!-- End About Area -->
+
+
+                </div>
+
+                <!-- Start Category Area -->
+                <section class="ed-category section-gap pt-10" style="display: none;">
+                    <div class="container ed-container">
+                        <div class="row">
+                            <div class="col-12">
+                                <div class="ed-section-head text-center">
+                                    <div class="ed-section-head__info">
+
+                                        <h3 class="ed-section-  m-0 ed-split-text" style="color: #7a45ee;">
+                                            The Problem
+                                        </h3>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-12">
+                                <div class="ed-category__wrappers">
+                                    <!-- Single Coure Card  -->
+                                    <div class="card-pb">
+                                        <div class="ed-category__cards wow fadeInUp" data-wow-delay=".3s"
+                                            data-wow-duration="1s">
+                                            <div class="ed-category__icon bg-1">
+                                                <img src="https://res.cloudinary.com/dqqfisfji/image/upload/v1770719454/rotate_gmoja5.png"
+                                                    alt="icon" style="width: 120px; height: 120px; margin: auto;" />
+                                            </div>
+                                        </div>
+                                        <div class="ed-category__infos text-center">
+                                            <h4>Endless swiping</h4>
+                                        </div>
+                                    </div>
+                                    <div class="card-pb">
+                                        <div class="ed-category__cards wow fadeInUp" data-wow-delay=".3s"
+                                            data-wow-duration="1s">
+                                            <div class="ed-category__icon bg-1">
+                                                <img src="https://res.cloudinary.com/dqqfisfji/image/upload/v1770719575/awkward_sfujl4.png"
+                                                    alt="icon" style="width: 100px; height: 100px; margin: auto;" />
+                                            </div>
+                                        </div>
+                                        <div class="ed-category__infos text-center">
+                                            <h4>Awkward openers</h4>
+                                        </div>
+                                    </div>
+                                    <div class="card-pb">
+                                        <div class="ed-category__cards wow fadeInUp" data-wow-delay=".3s"
+                                            data-wow-duration="1s">
+                                            <div class="ed-category__icon bg-1">
+                                                <img src="https://res.cloudinary.com/dqqfisfji/image/upload/v1770719728/link_r2rwgv.png"
+                                                    alt="icon" style="width: 120px; height: 120px; margin: auto;" />
+                                            </div>
+                                        </div>
+                                        <div class="ed-category__infos text-center">
+                                            <h4>Matches that go nowhere</h4>
+                                        </div>
+                                    </div>
+
+                                    <!-- <a class="ed-category__card wow fadeInUp" data-wow-delay=".7s"
+                                        data-wow-duration="1s">
+                                        <div class="ed-category__icon bg-3">
+                                            <img src="https://res.cloudinary.com/dqqfisfji/image/upload/v1770584442/awkward_e3c5y1.png"
+                                                alt="icon" />
+                                        </div>
+                                        <div class="ed-category__info">
+
+                                            <h4>Awkward openers</p>
+                                        </div>
+                                    </a>
+                            
+                                    <a class="ed-category__card wow fadeInUp" data-wow-delay=".9s"
+                                        data-wow-duration="1s">
+                                        <div class="ed-category__icon bg-4">
+                                            <img src="https://res.cloudinary.com/dqqfisfji/image/upload/v1770584442/link_hmyt4e.png"
+                                                alt="icon" />
+                                        </div>
+                                        <div class="ed-category__info">
+                                            <h4>Matches that go nowhere</h4>
+                                        </div>
+                                    </a> -->
+
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- End Category Area -->
+
+
+
+
+                <!-- Start Contact Area -->
+                <section class="ed-contact ed-contact--style2 section-gap pt-0 position-relative">
+                    <div class="container ed-container">
+                        <div class="row">
+                            <div class="col-12">
+                                <div class="ed-contact__inner">
+                                    <!-- Contact Image  -->
+                                    <div class="ed-contact__img">
+                                        <img src="https://res.cloudinary.com/dqqfisfji/image/upload/v1770583967/contact-img_pvojbe.png"
+                                            alt="contact-img" />
+                                    </div>
+
+                                    <!-- Contact Form  -->
+                                    <div class="ed-contact__form" id="apply-form">
+                                        <div class="ed-contact__form-head">
+
+                                            <h3 class="ed-contact__form-big-title ed-split-text right">
+                                                Join Waitlist Today
+                                            </h3>
+                                        </div>
+
+                                        <form
+                                            action="https://script.google.com/macros/s/AKfycbyQ88IoTIeljSN4J6BDp7bewyjWjIT2l7EuUgyQ8mREI1iHz6uPQSR_UHNN6wjowd_ZKg/exec"
+                                            method="POST" target="hidden_iframe" onsubmit="return handleSubmit();"
+                                            class="ed-contact__form-main" id="leadForm">
+
+                                            <!-- Success Message -->
+                                            <div id="successMessage" class="success-message"></div>
+
+                                            <div class="form-group">
+                                                <input type="text" id="name" name="name" placeholder="Full Name" />
+                                                <div class="error" id="nameError"></div>
+                                            </div>
+
+                                            <div class="form-group">
+                                                <input type="text" id="email" name="email"
+                                                    placeholder="Enter your email" />
+                                                <div class="error" id="emailError"></div>
+                                            </div>
+
+                                            <div class="form-group">
+                                                <input type="text" id="phone" name="phone" placeholder="Phone Number" />
+                                                <div class="error" id="phoneError"></div>
+                                            </div>
+
+                                            <div class="form-group">
+                                                <select name="issue">
+                                                    <option value="Getting ‘Catfished">Getting ‘Catfished</option>
+                                                    <option value="Nerves">Nerves</option>
+                                                    <option value="Wasting Time & Energy">Wasting Time & Energy</option>
+                                                    <option value="Rejection">Rejection</option>
+                                                    <option value="Emotional Availability">Emotional Availability
+                                                    </option>
+                                                    <option value="Disshonesty">Disshonesty</option>
+                                                    <option value="Being Ghosted">Being Ghosted</option>
+                                                </select>
+                                            </div>
+
+                                            <button type="submit" class="ed-btn" id="submitBtn">
+                                                Apply Now
+                                            </button>
+
+                                        </form>
+
+                                        <iframe name="hidden_iframe" style="display:none;"></iframe>
+
+
+                                
+                                        <!-- Toast -->
+                                        <div id="toast" class="toast">Form submitted successfully!</div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+
+                <div class="section-bg background-image"
+                    style="background-image: url('assets/images/section-bg-1.png');">
+                    <!-- Start About Area -->
+                    <section class="ed-about section-gap position-relative">
+                        <div class="container ed-container">
+                            <div class="row align-items-center">
+                                <div class="col-lg-6 col-12">
+                                    <!-- About Images  -->
+                                    <div class="ed-about__images">
+                                        <div class="ed-about__main-img">
+                                            <img src="https://res.cloudinary.com/dqqfisfji/image/upload/v1770453801/img2_erdcfm.png"
+                                                alt="about-img" />
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6 col-12 order-class">
+                                    <!-- About Content  -->
+                                    <div class="ed-about__content">
+                                        <div class="ed-section-head">
+                                            <span class="ed-section-head__sm-title">AIRA</span>
+                                            <h3 class="ed-section-head__title ed-split-text left">
+                                                The Solution
+                                            </h3>
+                                            <p class="ed-section-head__text">
+                                                Aira is your AI dating wingman / wingwoman
+
+                                            </p>
+                                        </div>
+                                        <div class="ed-about__feature">
+                                            <ul class="ed-about__features-list">
+                                                <li>
+                                                    <svg style="position: relative; top: 2px;"
+                                                        xmlns="http://www.w3.org/2000/svg" width="22" height="22"
+                                                        viewBox="0 0 24 24">
+                                                        <g fill="none" fill-rule="evenodd">
+                                                            <path
+                                                                d="m12.594 23.258l-.012.002l-.071.035l-.02.004l-.014-.004l-.071-.036q-.016-.004-.024.006l-.004.01l-.017.428l.005.02l.01.013l.104.074l.015.004l.012-.004l.104-.074l.012-.016l.004-.017l-.017-.427q-.004-.016-.016-.018m.264-.113l-.014.002l-.184.093l-.01.01l-.003.011l.018.43l.005.012l.008.008l.201.092q.019.005.029-.008l.004-.014l-.034-.614q-.005-.019-.02-.022m-.715.002a.02.02 0 0 0-.027.006l-.006.014l-.034.614q.001.018.017.024l.015-.002l.201-.093l.01-.008l.003-.011l.018-.43l-.003-.012l-.01-.01z" />
+                                                            <path fill="#834aa8"
+                                                                d="M19.495 3.133a1 1 0 0 1 1.352.309l.99 1.51a1 1 0 0 1-.155 1.279l-.003.004l-.014.013l-.057.053l-.225.215a84 84 0 0 0-3.62 3.736c-2.197 2.416-4.806 5.578-6.562 8.646c-.49.856-1.687 1.04-2.397.301l-6.485-6.738a1 1 0 0 1 .051-1.436l1.96-1.768A1 1 0 0 1 5.6 9.2l3.309 2.481c5.169-5.097 8.1-7.053 10.586-8.548" />
+                                                        </g>
+                                                    </svg>
+                                                    Psychology-based smart matching
+                                                </li>
+                                                <li>
+                                                    <svg style="position: relative; top: 2px;"
+                                                        xmlns="http://www.w3.org/2000/svg" width="22" height="22"
+                                                        viewBox="0 0 24 24">
+                                                        <g fill="none" fill-rule="evenodd">
+                                                            <path
+                                                                d="m12.594 23.258l-.012.002l-.071.035l-.02.004l-.014-.004l-.071-.036q-.016-.004-.024.006l-.004.01l-.017.428l.005.02l.01.013l.104.074l.015.004l.012-.004l.104-.074l.012-.016l.004-.017l-.017-.427q-.004-.016-.016-.018m.264-.113l-.014.002l-.184.093l-.01.01l-.003.011l.018.43l.005.012l.008.008l.201.092q.019.005.029-.008l.004-.014l-.034-.614q-.005-.019-.02-.022m-.715.002a.02.02 0 0 0-.027.006l-.006.014l-.034.614q.001.018.017.024l.015-.002l.201-.093l.01-.008l.003-.011l.018-.43l-.003-.012l-.01-.01z" />
+                                                            <path fill="#834aa8"
+                                                                d="M19.495 3.133a1 1 0 0 1 1.352.309l.99 1.51a1 1 0 0 1-.155 1.279l-.003.004l-.014.013l-.057.053l-.225.215a84 84 0 0 0-3.62 3.736c-2.197 2.416-4.806 5.578-6.562 8.646c-.49.856-1.687 1.04-2.397.301l-6.485-6.738a1 1 0 0 1 .051-1.436l1.96-1.768A1 1 0 0 1 5.6 9.2l3.309 2.481c5.169-5.097 8.1-7.053 10.586-8.548" />
+                                                        </g>
+                                                    </svg>
+                                                    No fake profiles or time-wasters
+                                                </li>
+                                                <li>
+                                                    <svg style="position: relative; top: 2px;"
+                                                        xmlns="http://www.w3.org/2000/svg" width="22" height="22"
+                                                        viewBox="0 0 24 24">
+                                                        <g fill="none" fill-rule="evenodd">
+                                                            <path
+                                                                d="m12.594 23.258l-.012.002l-.071.035l-.02.004l-.014-.004l-.071-.036q-.016-.004-.024.006l-.004.01l-.017.428l.005.02l.01.013l.104.074l.015.004l.012-.004l.104-.074l.012-.016l.004-.017l-.017-.427q-.004-.016-.016-.018m.264-.113l-.014.002l-.184.093l-.01.01l-.003.011l.018.43l.005.012l.008.008l.201.092q.019.005.029-.008l.004-.014l-.034-.614q-.005-.019-.02-.022m-.715.002a.02.02 0 0 0-.027.006l-.006.014l-.034.614q.001.018.017.024l.015-.002l.201-.093l.01-.008l.003-.011l.018-.43l-.003-.012l-.01-.01z" />
+                                                            <path fill="#834aa8"
+                                                                d="M19.495 3.133a1 1 0 0 1 1.352.309l.99 1.51a1 1 0 0 1-.155 1.279l-.003.004l-.014.013l-.057.053l-.225.215a84 84 0 0 0-3.62 3.736c-2.197 2.416-4.806 5.578-6.562 8.646c-.49.856-1.687 1.04-2.397.301l-6.485-6.738a1 1 0 0 1 .051-1.436l1.96-1.768A1 1 0 0 1 5.6 9.2l3.309 2.481c5.169-5.097 8.1-7.053 10.586-8.548" />
+                                                        </g>
+                                                    </svg>
+                                                    AI help with first messages &
+                                                    conversations
+                                                </li>
+                                                <li>
+                                                    <svg style="position: relative; top: 2px;"
+                                                        xmlns="http://www.w3.org/2000/svg" width="22" height="22"
+                                                        viewBox="0 0 24 24">
+                                                        <g fill="none" fill-rule="evenodd">
+                                                            <path
+                                                                d="m12.594 23.258l-.012.002l-.071.035l-.02.004l-.014-.004l-.071-.036q-.016-.004-.024.006l-.004.01l-.017.428l.005.02l.01.013l.104.074l.015.004l.012-.004l.104-.074l.012-.016l.004-.017l-.017-.427q-.004-.016-.016-.018m.264-.113l-.014.002l-.184.093l-.01.01l-.003.011l.018.43l.005.012l.008.008l.201.092q.019.005.029-.008l.004-.014l-.034-.614q-.005-.019-.02-.022m-.715.002a.02.02 0 0 0-.027.006l-.006.014l-.034.614q.001.018.017.024l.015-.002l.201-.093l.01-.008l.003-.011l.018-.43l-.003-.012l-.01-.01z" />
+                                                            <path fill="#834aa8"
+                                                                d="M19.495 3.133a1 1 0 0 1 1.352.309l.99 1.51a1 1 0 0 1-.155 1.279l-.003.004l-.014.013l-.057.053l-.225.215a84 84 0 0 0-3.62 3.736c-2.197 2.416-4.806 5.578-6.562 8.646c-.49.856-1.687 1.04-2.397.301l-6.485-6.738a1 1 0 0 1 .051-1.436l1.96-1.768A1 1 0 0 1 5.6 9.2l3.309 2.481c5.169-5.097 8.1-7.053 10.586-8.548" />
+                                                        </g>
+                                                    </svg>
+                                                    Built to get you on real dates
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </section>
+                    <!-- End About Area -->
+
+
+                </div>
+
+                <!-- Start Why Choose Area -->
+                <section class="ed-why-choose section-gap background-image position-relative"
+                    style="background-image: url('assets/images/section-bg-2.pngs');">
+
+                    <div class="container ed-container">
+                        <div class="row align-items-center">
+                            <div class="col-lg-6 col-12">
+                                <div class="ed-w-choose__content">
+                                    <div class="ed-section-head">
+
+                                        <h3 class="ed-section-head__title ed-split-text left">
+                                            Why Join the Waitlist?
+
+                                        </h3>
+
+                                    </div>
+
+                                    <div class="ed-w-choose__info">
+
+                                        <!-- Single Info  -->
+                                        <div class="ed-w-choose__info-single">
+                                            <div class="ed-w-choose__info-head">
+                                                <div class="ed-w-choose__info-icon bg-2">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50"
+                                                        viewBox="0 0 80 80">
+                                                        <g fill="none" fill-rule="evenodd" clip-rule="evenodd">
+                                                            <path fill="#eb5757"
+                                                                d="M17.373 20.806a14 14 0 0 0 0 19.799l14.142 14.142l7.071 7.07a2 2 0 0 0 2.829 0l7.07-7.07l14.143-14.142a14 14 0 0 0-19.8-19.8l-2.137 2.138a.977.977 0 0 1-1.382 0l-2.137-2.137a14 14 0 0 0-19.799 0" />
+                                                            <path fill="#f2f2f2"
+                                                                d="M28.687 30.403a7 7 0 0 0 0 9.9L40 51.615l11.314-11.314a7 7 0 1 0-9.9-9.9l-1.068 1.07l-.346.345l-.345-.346l-1.069-1.068a7 7 0 0 0-9.9 0" />
+                                                        </g>
+                                                    </svg>
+                                                </div>
+                                                <h5>Priority matching at launch</h5>
+                                            </div>
+                                        </div>
+                                        <!-- Single Info  -->
+                                        <div class="ed-w-choose__info-single">
+                                            <div class="ed-w-choose__info-head">
+                                                <div class="ed-w-choose__info-icon bg-1">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50"
+                                                        viewBox="0 0 80 80">
+                                                        <g fill="none" fill-rule="evenodd" clip-rule="evenodd">
+                                                            <path fill="#eb5757"
+                                                                d="M17.373 20.806a14 14 0 0 0 0 19.799l14.142 14.142l7.071 7.07a2 2 0 0 0 2.829 0l7.07-7.07l14.143-14.142a14 14 0 0 0-19.8-19.8l-2.137 2.138a.977.977 0 0 1-1.382 0l-2.137-2.137a14 14 0 0 0-19.799 0" />
+                                                            <path fill="#f2f2f2"
+                                                                d="M28.687 30.403a7 7 0 0 0 0 9.9L40 51.615l11.314-11.314a7 7 0 1 0-9.9-9.9l-1.068 1.07l-.346.345l-.345-.346l-1.069-1.068a7 7 0 0 0-9.9 0" />
+                                                        </g>
+                                                    </svg>
+                                                </div>
+                                                <h5>Early access before public launch</h5>
+                                            </div>
+
+                                        </div>
+                                        <div class="ed-w-choose__info-single">
+                                            <div class="ed-w-choose__info-head">
+                                                <div class="ed-w-choose__info-icon bg-2">
+                                                    <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50"
+                                                        viewBox="0 0 80 80">
+                                                        <g fill="none" fill-rule="evenodd" clip-rule="evenodd">
+                                                            <path fill="#eb5757"
+                                                                d="M17.373 20.806a14 14 0 0 0 0 19.799l14.142 14.142l7.071 7.07a2 2 0 0 0 2.829 0l7.07-7.07l14.143-14.142a14 14 0 0 0-19.8-19.8l-2.137 2.138a.977.977 0 0 1-1.382 0l-2.137-2.137a14 14 0 0 0-19.799 0" />
+                                                            <path fill="#f2f2f2"
+                                                                d="M28.687 30.403a7 7 0 0 0 0 9.9L40 51.615l11.314-11.314a7 7 0 1 0-9.9-9.9l-1.068 1.07l-.346.345l-.345-.346l-1.069-1.068a7 7 0 0 0-9.9 0" />
+                                                        </g>
+                                                    </svg>
+                                                </div>
+                                                <h5>Exclusive perks for early users</h5>
+                                            </div>
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-6 col-12">
+                                <div class="ed-w-choose__images position-relative">
+                                    <!-- Why Choose Image  -->
+                                    <div class="ed-w-choose__main-img">
+                                        <img src="https://res.cloudinary.com/dqqfisfji/image/upload/v1770721152/ChatGPT_Image_Feb_10_2026_04_28_56_PM_cig1aa.png"
+                                            alt="why-choose-img" />
+                                    </div>
+
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- End Why Choose Area -->
+
+
+                <!-- End Contact Area -->
+                <div class="ed-footer__bottom">
+                    <div class="container ed-container">
+                        <div class="row">
+                            <div class="col-12">
+                                <p class="ed-footer__copyright-text">
+                                    Copyright 2026&nbsp;Aira&nbsp;| Developed By
+                                    <a href="" target="_blank">Aira</a>. All Rights Reserved
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </main>
+
+
+        </div>
+    </div>
+
+
+
+
+    <!-- Start Back To Top  -->
+    <div class="progress-wrap">
+        <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+        </svg>
+    </div>
+    <!-- End Back To Top -->
+
+    <!-- Jquery JS -->
+    <script src="assets/plugins/js/jquery.min.js"></script>
+    <script src="assets/plugins/js/jquery-migrate.js"></script>
+    <!-- Bootstrap JS -->
+    <script src="assets/plugins/js/bootstrap.min.js"></script>
+
+    <!-- Gsap JS -->
+    <script src="assets/plugins/js/gsap/gsap.js"></script>
+    <script src="assets/plugins/js/gsap/gsap-scroll-to-plugin.js"></script>
+    <script src="assets/plugins/js/gsap/gsap-scroll-smoother.js"></script>
+    <script src="assets/plugins/js/gsap/gsap-scroll-trigger.js"></script>
+    <script src="assets/plugins/js/gsap/gsap-split-text.js"></script>
+
+    <!-- Wow JS -->
+    <script src="assets/plugins/js/wow.min.js"></script>
+    <!-- Owl Carousel JS -->
+    <script src="assets/plugins/js/owl.carousel.min.js"></script>
+    <!-- Swiper Slider JS -->
+    <script src="assets/plugins/js/swiper-bundle.min.js"></script>
+    <!-- Magnific Popup JS -->
+    <script src="assets/plugins/js/magnific-popup.min.js"></script>
+    <!-- CounterUp  JS -->
+    <script src="assets/plugins/js/jquery.counterup.min.js"></script>
+    <script src="assets/plugins/js/waypoints.min.js"></script>
+    <!-- Nice Select JS -->
+    <script src="assets/plugins/js/nice-select.min.js"></script>
+    <!-- Back To Top JS -->
+    <script src="assets/plugins/js/backToTop.js"></script>
+
+    <!-- Main JS -->
+    <script src="assets/plugins/js/active.js"></script>
+    <script>
+        const form = document.getElementById("leadForm");
+        const nameInput = document.getElementById("name");
+        const emailInput = document.getElementById("email");
+        const phoneInput = document.getElementById("phone");
+        const submitBtn = document.getElementById("submitBtn");
+        const successMessage = document.getElementById("successMessage");
+
+        function showError(input, message) {
+            input.classList.add("error-border");
+            document.getElementById(input.id + "Error").innerText = message;
+        }
+
+        function clearError(input) {
+            input.classList.remove("error-border");
+            document.getElementById(input.id + "Error").innerText = "";
+        }
+
+        // 🔹 Individual Field Validation
+        function validateName() {
+            if (!nameInput.value.trim()) {
+                showError(nameInput, "Name is required.");
+                return false;
+            } else if (!/^[A-Za-z\s]+$/.test(nameInput.value)) {
+                showError(nameInput, "Name should contain only letters.");
+                return false;
+            }
+            clearError(nameInput);
+            return true;
+        }
+
+        function validateEmail() {
+            if (!emailInput.value.trim()) {
+                showError(emailInput, "Email is required.");
+                return false;
+            } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailInput.value)) {
+                showError(emailInput, "Enter valid email.");
+                return false;
+            }
+            clearError(emailInput);
+            return true;
+        }
+
+        function validatePhone() {
+            if (!phoneInput.value.trim()) {
+                showError(phoneInput, "Phone is required.");
+                return false;
+            } else if (!/^[0-9]{10,15}$/.test(phoneInput.value)) {
+                showError(phoneInput, "Phone must be 10-15 digits.");
+                return false;
+            }
+            clearError(phoneInput);
+            return true;
+        }
+
+        // 🔹 Live Validation
+        nameInput.addEventListener("input", validateName);
+        emailInput.addEventListener("input", validateEmail);
+        phoneInput.addEventListener("input", validatePhone);
+
+        // 🔹 Submit Validation
+        function handleSubmit() {
+            successMessage.style.display = "none";
+
+            const isNameValid = validateName();
+            const isEmailValid = validateEmail();
+            const isPhoneValid = validatePhone();
+
+            if (!isNameValid || !isEmailValid || !isPhoneValid) {
+                return false; // stop submit
+            }
+
+            // Show Applying state
+            submitBtn.innerText = "Applying...";
+            submitBtn.disabled = true;
+
+            submitted = true;
+            return true;
+        }
+
+        // 🔹 Success Handling
+        var submitted = false;
+
+        document.querySelector("iframe[name='hidden_iframe']").onload = function () {
+            if (submitted) {
+                successMessage.innerText = "Form submitted successfully!";
+                successMessage.style.display = "block";
+
+                form.reset();
+
+                submitBtn.innerText = "Apply Now";
+                submitBtn.disabled = false;
+
+                setTimeout(() => {
+                    successMessage.style.display = "none";
+                }, 5000);
+
+                submitted = false;
+            }
+        };
+    </script>
+
+
+</body>
+
+
+</html>

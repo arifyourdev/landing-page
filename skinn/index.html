@@ -1,0 +1,622 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>The Skinny Drip</title>
+    <meta name="description" content="The Skinny Drip">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.ico">
+
+    <!-- ======= All CSS Plugins here ======== -->
+    <link rel="stylesheet" href="assets/css/plugins/swiper-bundle.min.css">
+    <link rel="stylesheet" href="assets/css/plugins/glightbox.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;500;700;900&amp;family=Karma:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet">
+
+    <!-- Plugin css -->
+    <link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css">
+
+    <!-- Custom Style CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+<body>
+    <style>
+        .flex-li {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            margin-bottom: 15px;
+        }
+
+        .flex-li p {
+            font-weight: 500;
+        }
+
+        .contact__form {
+            margin-left: 0rem !important;
+        }
+
+        .section--padding {
+            padding-top: 0rem;
+        }
+
+        .main__logo--title {
+            font-size: 36px;
+
+        }
+
+        .main__logo--link {
+            color: #c97f5f;
+        }
+
+        .hero__slider--items {
+            padding: 70px 0;
+        }
+
+        .error {
+            color: red;
+            font-size: 13px;
+            margin-top: 4px;
+        }
+
+        .success-message {
+            background: #d4edda;
+            color: #155724;
+            padding: 10px;
+            margin-bottom: 15px;
+            display: none;
+            border-radius: 4px;
+        }
+
+        input.error-border {
+            border: 1px solid red;
+        }
+
+        button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+    </style>
+
+    <!-- Start header area -->
+    <header class="header__section">
+
+        <div class="main__header position__relative header__sticky">
+            <div class="container">
+                <div class="main__header--inner d-flex justify-content-between align-items-center">
+                    <div class="main__logo">
+                        <h1 class="main__logo--title"><a class="main__logo--link" href="/">
+                                Skinny
+                            </a></h1>
+                    </div>
+
+                    <div class="header__account">
+                        <ul class="header__account--wrapper d-flex align-items-center">
+                            <li class="header__account--items  header__account--search__items ">
+                                <a class="primary__btn slider__btn apply-scroll" href="#apply-form">
+                                    Book Now
+                                    <svg width="17" height="12" viewBox="0 0 17 12" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M15.9732 5.19375L11.1893 0.460018C11.1225 0.392216 11.0412 0.338185 10.9507 0.301395C10.8601 0.264605 10.7623 0.245867 10.6636 0.246372C10.5648 0.246877 10.4672 0.266615 10.377 0.304329C10.2869 0.342044 10.2061 0.396903 10.14 0.465385C10.001 0.610077 9.9245 0.79778 9.92549 0.992021C9.92649 1.18626 10.0049 1.37316 10.1454 1.51643L13.6531 4.9864L0.935903 5.05145C0.734471 5.06613 0.546408 5.15137 0.409525 5.29006C0.272641 5.42874 0.197086 5.61057 0.19805 5.799C0.199014 5.98743 0.276425 6.16848 0.41472 6.30575C0.553015 6.44303 0.74194 6.52635 0.943512 6.53896L13.6586 6.47392L10.1866 9.98155C10.0475 10.1262 9.97108 10.3139 9.97207 10.5082C9.97306 10.7024 10.0514 10.8893 10.192 11.0326C10.2588 11.1004 10.3401 11.1544 10.4306 11.1912C10.5212 11.228 10.6189 11.2467 10.7177 11.2462C10.8165 11.2457 10.9141 11.226 11.0042 11.1883C11.0944 11.1506 11.1751 11.0957 11.2413 11.0272L15.9786 6.25458C16.1206 6.1093 16.1989 5.91956 16.1979 5.72303C16.1969 5.5265 16.1167 5.33757 15.9732 5.19375Z"
+                                            fill="currentColor"></path>
+                                    </svg>
+                                </a>
+                            </li>
+
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- End header area -->
+
+    <main class="main__content_wrapper">
+        <!-- Start slider section -->
+        <section class="hero__slider--section">
+            <div class="hero__slider--activation swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="hero__slider--items">
+                            <div class="container">
+                                <div class="row">
+                                    <div class="col-lg-6 col-md-6">
+                                        <div class="slider__content">
+                                            <h2 class="slider__maintitle text__primary h1">Elevate Your Energy. Refine
+                                                Your Glow.</h2>
+                                            <p class="slider__desc">At Non Ordinaire, we believe wellness should feel
+                                                exceptional — never ordinary.
+                                                The Skinny Drip is a carefully curated IV infusion designed to support
+                                                your body from the inside
+                                                out, helping you feel energised, balanced, and revitalised.
+                                            </p>
+                                            <p class="slider__desc">Whether you’re kick-starting a health reset,
+                                                supporting an active lifestyle, or simply seeking a
+                                                brighter glow, the Skinny Drip is your go-to for modern aesthetic
+                                                wellness.</p>
+                                            <a class="primary__btn slider__btn apply-scroll" href="#apply-form">
+                                                Book Now
+                                                <svg width="17" height="12" viewBox="0 0 17 12" fill="none"
+                                                    xmlns="http://www.w3.org/2000/svg">
+                                                    <path
+                                                        d="M15.9732 5.19375L11.1893 0.460018C11.1225 0.392216 11.0412 0.338185 10.9507 0.301395C10.8601 0.264605 10.7623 0.245867 10.6636 0.246372C10.5648 0.246877 10.4672 0.266615 10.377 0.304329C10.2869 0.342044 10.2061 0.396903 10.14 0.465385C10.001 0.610077 9.9245 0.79778 9.92549 0.992021C9.92649 1.18626 10.0049 1.37316 10.1454 1.51643L13.6531 4.9864L0.935903 5.05145C0.734471 5.06613 0.546408 5.15137 0.409525 5.29006C0.272641 5.42874 0.197086 5.61057 0.19805 5.799C0.199014 5.98743 0.276425 6.16848 0.41472 6.30575C0.553015 6.44303 0.74194 6.52635 0.943512 6.53896L13.6586 6.47392L10.1866 9.98155C10.0475 10.1262 9.97108 10.3139 9.97207 10.5082C9.97306 10.7024 10.0514 10.8893 10.192 11.0326C10.2588 11.1004 10.3401 11.1544 10.4306 11.1912C10.5212 11.228 10.6189 11.2467 10.7177 11.2462C10.8165 11.2457 10.9141 11.226 11.0042 11.1883C11.0944 11.1506 11.1751 11.0957 11.2413 11.0272L15.9786 6.25458C16.1206 6.1093 16.1989 5.91956 16.1979 5.72303C16.1969 5.5265 16.1167 5.33757 15.9732 5.19375Z"
+                                                        fill="currentColor" />
+                                                </svg>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="hero__slider--layer">
+                                <img class="slider__layer--img" src="assets/img/slider/home1-slider2-layer.png"
+                                    alt="slider-img">
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+        <!-- End slider section -->
+
+
+        <!-- Start image width text section -->
+        <section class="image__width--text__section position-relative">
+            <div class="container">
+                <div class="image__width--text__inner d-flex position-relative">
+                    <div class="image__width--text__thumbnail position-relative">
+                        <img src="assets/img/banner/banner1.webp" alt="image">
+                        <div class="image__width--text">
+                            <h2 class="image__width--text__title">What Is the Skinny Drip?</h2>
+                            <p class="image__width--text__desc">A carefully curated IV infusion formulated to support
+                                metabolic function, energy levels, and overall wellbeing — delivered directly into the
+                                bloodstream.</p>
+                            <div class="image__width--text__footer">
+                                <a class="image__width--text__link apply-scroll" href="#apply-form">Book Now
+                                    <svg width="9" height="12" viewBox="0 0 10 16" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M1 1L7.96317 7.96317L1 14.9263" stroke="currentColor"
+                                            stroke-width="2" />
+                                    </svg>
+                                </a>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="image__width--text__thumbnail thumbnail2">
+                        <img src="assets/img/banner/banner2.webp" alt="image">
+                    </div>
+                </div>
+            </div>
+            <!-- <img class="section__shape--img" src="assets/img/other/shape-img1.webp" alt="shape-img">
+            <img class="section__shape--img two" src="assets/img/other/shape-img2.webp" alt="shape-img"> -->
+        </section>
+        <!-- End image width text section -->
+
+        <section class="about__Section section--padding">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 col-md-6 col-sm-6">
+                        <div class="about__thumbnail padding__left position-relative">
+                            <img src="assets/img/other/about.webp" alt="img">
+                            <!-- <div class="about__experience--text text-center">
+                                <span class="about__experience--years"><span class="about__experience--years__inner">15</span>+</span>
+                                <span class="about__experience--title">YEARS
+                                    EXPERIENCE</span>
+                            </div> -->
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-6 col-sm-6">
+                        <div class="about__content padding__left">
+                            <h3 class="about__content--subtitle">Skin</h3>
+                            <h2 class="about__content--title">Benefits You May Experience</h2>
+
+                            <ul>
+                                <li class="flex-li">
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em"
+                                            viewBox="0 0 512 512">
+                                            <path fill="#c97f5f"
+                                                d="M17.47 250.9C88.82 328.1 158 397.6 224.5 485.5c72.3-143.8 146.3-288.1 268.4-444.37L460 26.06C356.9 135.4 276.8 238.9 207.2 361.9c-48.4-43.6-126.62-105.3-174.38-137z"
+                                                stroke-width="13" stroke="#c97f5f" />
+                                        </svg>
+                                    </span>
+                                    <p>Supports fat-burning processes</p>
+                                </li>
+                                <li class="flex-li">
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em"
+                                            viewBox="0 0 512 512">
+                                            <path fill="#c97f5f"
+                                                d="M17.47 250.9C88.82 328.1 158 397.6 224.5 485.5c72.3-143.8 146.3-288.1 268.4-444.37L460 26.06C356.9 135.4 276.8 238.9 207.2 361.9c-48.4-43.6-126.62-105.3-174.38-137z"
+                                                stroke-width="13" stroke="#c97f5f" />
+                                        </svg>
+                                    </span>
+                                    <p>Helps boost energy levels</p>
+                                </li>
+                                <li class="flex-li">
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em"
+                                            viewBox="0 0 512 512">
+                                            <path fill="#c97f5f"
+                                                d="M17.47 250.9C88.82 328.1 158 397.6 224.5 485.5c72.3-143.8 146.3-288.1 268.4-444.37L460 26.06C356.9 135.4 276.8 238.9 207.2 361.9c-48.4-43.6-126.62-105.3-174.38-137z"
+                                                stroke-width="13" stroke="#c97f5f" />
+                                        </svg>
+                                    </span>
+                                    <p>May improve mood and mental clarity</p>
+                                </li>
+                                <li class="flex-li">
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em"
+                                            viewBox="0 0 512 512">
+                                            <path fill="#c97f5f"
+                                                d="M17.47 250.9C88.82 328.1 158 397.6 224.5 485.5c72.3-143.8 146.3-288.1 268.4-444.37L460 26.06C356.9 135.4 276.8 238.9 207.2 361.9c-48.4-43.6-126.62-105.3-174.38-137z"
+                                                stroke-width="13" stroke="#c97f5f" />
+                                        </svg>
+                                    </span>
+                                    <p>Supports hormonal balance</p>
+                                </li>
+                                <li class="flex-li">
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em"
+                                            viewBox="0 0 512 512">
+                                            <path fill="#c97f5f"
+                                                d="M17.47 250.9C88.82 328.1 158 397.6 224.5 485.5c72.3-143.8 146.3-288.1 268.4-444.37L460 26.06C356.9 135.4 276.8 238.9 207.2 361.9c-48.4-43.6-126.62-105.3-174.38-137z"
+                                                stroke-width="13" stroke="#c97f5f" />
+                                        </svg>
+                                    </span>
+                                    <p>Aids muscle recovery</p>
+                                </li>
+                                <li class="flex-li">
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em"
+                                            viewBox="0 0 512 512">
+                                            <path fill="#c97f5f"
+                                                d="M17.47 250.9C88.82 328.1 158 397.6 224.5 485.5c72.3-143.8 146.3-288.1 268.4-444.37L460 26.06C356.9 135.4 276.8 238.9 207.2 361.9c-48.4-43.6-126.62-105.3-174.38-137z"
+                                                stroke-width="13" stroke="#c97f5f" />
+                                        </svg>
+                                    </span>
+                                    <p>Encourages a healthy metabolism</p>
+                                </li>
+                            </ul>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="about__Section section--padding">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 col-md-6 col-sm-6">
+                        <div class="about__content padding__left">
+
+                            <h2 class="about__content--title">Why Choose Non Ordinaire?</h2>
+
+                            <ul>
+                                <li class="flex-li">
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em"
+                                            viewBox="0 0 512 512">
+                                            <path fill="#c97f5f"
+                                                d="M17.47 250.9C88.82 328.1 158 397.6 224.5 485.5c72.3-143.8 146.3-288.1 268.4-444.37L460 26.06C356.9 135.4 276.8 238.9 207.2 361.9c-48.4-43.6-126.62-105.3-174.38-137z"
+                                                stroke-width="13" stroke="#c97f5f" />
+                                        </svg>
+                                    </span>
+                                    <p>Medical-grade IV therapy</p>
+                                </li>
+                                <li class="flex-li">
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em"
+                                            viewBox="0 0 512 512">
+                                            <path fill="#c97f5f"
+                                                d="M17.47 250.9C88.82 328.1 158 397.6 224.5 485.5c72.3-143.8 146.3-288.1 268.4-444.37L460 26.06C356.9 135.4 276.8 238.9 207.2 361.9c-48.4-43.6-126.62-105.3-174.38-137z"
+                                                stroke-width="13" stroke="#c97f5f" />
+                                        </svg>
+                                    </span>
+                                    <p> Qualified professionals</p>
+                                </li>
+                                <li class="flex-li">
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em"
+                                            viewBox="0 0 512 512">
+                                            <path fill="#c97f5f"
+                                                d="M17.47 250.9C88.82 328.1 158 397.6 224.5 485.5c72.3-143.8 146.3-288.1 268.4-444.37L460 26.06C356.9 135.4 276.8 238.9 207.2 361.9c-48.4-43.6-126.62-105.3-174.38-137z"
+                                                stroke-width="13" stroke="#c97f5f" />
+                                        </svg>
+                                    </span>
+                                    <p> Luxury clinical environment</p>
+                                </li>
+                                <li class="flex-li">
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em"
+                                            viewBox="0 0 512 512">
+                                            <path fill="#c97f5f"
+                                                d="M17.47 250.9C88.82 328.1 158 397.6 224.5 485.5c72.3-143.8 146.3-288.1 268.4-444.37L460 26.06C356.9 135.4 276.8 238.9 207.2 361.9c-48.4-43.6-126.62-105.3-174.38-137z"
+                                                stroke-width="13" stroke="#c97f5f" />
+                                        </svg>
+                                    </span>
+                                    <p>Personalised consultations</p>
+                                </li>
+                                <li class="flex-li">
+                                    <span>
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em"
+                                            viewBox="0 0 512 512">
+                                            <path fill="#c97f5f"
+                                                d="M17.47 250.9C88.82 328.1 158 397.6 224.5 485.5c72.3-143.8 146.3-288.1 268.4-444.37L460 26.06C356.9 135.4 276.8 238.9 207.2 361.9c-48.4-43.6-126.62-105.3-174.38-137z"
+                                                stroke-width="13" stroke="#c97f5f" />
+                                        </svg>
+                                    </span>
+                                    <p> Designed for modern lifestyles</p>
+                                </li>
+
+                            </ul>
+                            <p>We combine aesthetics, science, and care — because feeling good should look effortless.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-6 col-sm-6">
+                        <div class="about__thumbnail padding__left position-relative">
+                            <img src="assets/img/other/banner-menu.jpg" alt="img">
+                            <!-- <div class="about__experience--text text-center">
+                                <span class="about__experience--years"><span class="about__experience--years__inner">15</span>+</span>
+                                <span class="about__experience--title">YEARS
+                                    EXPERIENCE</span>
+                            </div> -->
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="advice__banner--section section--padding pt-0">
+            <div class="advice__banner--box position-relative">
+                <img class="advice__banner--thumbnail height_260 border-radius-5"
+                    src="assets/img/banner/banner-fullwidth5.webp" alt="banner">
+                <div class="advice__banner--content style2">
+                    <h2 class="advice__banner--title">Your Experience</h2>
+                    <p class="advice__banner--desc mb-30">From the moment you arrive, you’ll be looked after in a
+                        relaxed, refined setting. Sit back,
+                        unwind, and let your body <br> absorb the benefits — most treatments take around 45–60 minutes.
+                    </p>
+                    <a class="advice__banner--btn primary__btn" href="#">Book NOW</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact__section section--padding">
+            <div class="container">
+                <div class="contact__section--heading text-center mb-40">
+                    <h2 class="contact__section--heading__maintitle">Ready to Feel Non Ordinaire?</h2>
+                    <p class="contact__section--heading__desc">Book your Skinny Drip consultation today and take the
+                        next step toward elevated wellness. </p>
+                </div>
+                <div id="successMessage" class="success-message"></div>
+                <div class="main__contact--area position__relative">
+                    <div class="contact__form" id="apply-form">
+                        <!-- <h3 class="contact__form--title mb-30">Contact Me</h3> -->
+                        <form class="contact__form--inner"
+                            action="https://script.google.com/macros/s/AKfycbwYOiUkJ1iUehLK9b8p9gX844Jv816pTMm7qEhouDFKLBAXW3Olx1HF8uZgQFxfQcsPEw/exec"
+                            method="POST" target="hidden_iframe" onsubmit="return handleSubmit();" id="leadForm">
+                            <div class="row">
+                                <div class="col-lg-6 col-md-6">
+                                    <div class="contact__form--list mb-20">
+                                        <label class="contact__form--label" for="input1">Full Name <span
+                                                class="contact__form--label__star">*</span></label>
+                                        <input class="contact__form--input" name="name" id="name"
+                                            placeholder="Your First Name" type="text">
+                                        <div class="error" id="nameError"></div>
+                                    </div>
+                                </div>
+                                <!-- <div class="col-lg-6 col-md-6">
+                                    <div class="contact__form--list mb-20">
+                                        <label class="contact__form--label" for="input2">Last Name <span
+                                                class="contact__form--label__star">*</span></label>
+                                        <input class="contact__form--input" name="lastname" id="input2"
+                                            placeholder="Your Last Name" type="text">
+                                    </div>
+                                </div> -->
+                                <div class="col-lg-6 col-md-6">
+                                    <div class="contact__form--list mb-20">
+                                        <label class="contact__form--label" for="input3">Phone Number <span
+                                                class="contact__form--label__star">*</span></label>
+                                        <input class="contact__form--input" name="phone" id="phone"
+                                            placeholder="Phone number" type="text">
+                                        <div class="error" id="phoneError"></div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-12 col-md-12">
+                                    <div class="contact__form--list mb-20">
+                                        <label class="contact__form--label" for="input4">Email <span
+                                                class="contact__form--label__star">*</span></label>
+                                        <input class="contact__form--input" name="email" id="email" placeholder="Email"
+                                            type="text">
+                                        <div class="error" id="emailError"></div>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="contact__form--list mb-15">
+                                        <label class="contact__form--label" for="input5">Write Your Message <span
+                                                class="contact__form--label__star">*</span></label>
+                                        <textarea class="contact__form--textarea" name="message" id="message"
+                                            placeholder="Write Your Message"></textarea>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="contact__form--btn primary__btn" type="submit" id="submitBtn"> <span>Submit
+                                    Now</span></button>
+                        </form>
+                        <iframe name="hidden_iframe" style="display:none;"></iframe>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Start footer section -->
+    <footer class="footer__section footer__bg">
+
+        <div class="footer__bottom">
+            <div class="container">
+                <div class="footer__bottom--inenr d-flex justify-content-center align-items-center ">
+                    <p class="copyright__content mb-0"><span class="text__secondary">©2026</span> Powered by <a
+                            class="copyright__content--link" target="_blank" href="#">The Skinny Drip</a> . All Rights
+                        Reserved.</p>
+
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- End footer section -->
+
+    <script>
+
+        const form = document.getElementById("leadForm");
+        const nameInput = document.getElementById("name");
+        const emailInput = document.getElementById("email");
+        const phoneInput = document.getElementById("phone");
+        const submitBtn = document.getElementById("submitBtn");
+        const successMessage = document.getElementById("successMessage");
+
+        function showError(input, message) {
+            input.classList.add("error-border");
+            document.getElementById(input.id + "Error").innerText = message;
+        }
+
+        function clearError(input) {
+            input.classList.remove("error-border");
+            document.getElementById(input.id + "Error").innerText = "";
+        }
+
+        // 🔹 Individual Field Validation
+        function validateName() {
+            if (!nameInput.value.trim()) {
+                showError(nameInput, "Name is required.");
+                return false;
+            } else if (!/^[A-Za-z\s]+$/.test(nameInput.value)) {
+                showError(nameInput, "Name should contain only letters.");
+                return false;
+            }
+            clearError(nameInput);
+            return true;
+        }
+
+        function validateEmail() {
+            if (!emailInput.value.trim()) {
+                showError(emailInput, "Email is required.");
+                return false;
+            } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailInput.value)) {
+                showError(emailInput, "Enter valid email.");
+                return false;
+            }
+            clearError(emailInput);
+            return true;
+        }
+
+        function validatePhone() {
+            if (!phoneInput.value.trim()) {
+                showError(phoneInput, "Phone is required.");
+                return false;
+            } else if (!/^[0-9]{10,15}$/.test(phoneInput.value)) {
+                showError(phoneInput, "Phone must be 10-15 digits.");
+                return false;
+            }
+            clearError(phoneInput);
+            return true;
+        }
+
+        // 🔹 Live Validation
+        nameInput.addEventListener("input", validateName);
+        emailInput.addEventListener("input", validateEmail);
+        phoneInput.addEventListener("input", validatePhone);
+
+        // 🔹 Submit Validation
+        function handleSubmit() {
+            successMessage.style.display = "none";
+
+            const isNameValid = validateName();
+            const isEmailValid = validateEmail();
+            const isPhoneValid = validatePhone();
+
+            if (!isNameValid || !isEmailValid || !isPhoneValid) {
+                return false; // stop submit
+            }
+
+            // Show Applying state
+            submitBtn.innerText = "Applying...";
+            submitBtn.disabled = true;
+
+            submitted = true;
+            return true;
+        }
+
+        // 🔹 Success Handling
+        var submitted = false;
+
+        document.querySelector("iframe[name='hidden_iframe']").onload = function () {
+            if (submitted) {
+                successMessage.innerText = "Form submitted successfully!";
+                successMessage.style.display = "block";
+
+                form.reset();
+
+                submitBtn.innerText = "Apply Now";
+                submitBtn.disabled = false;
+
+                setTimeout(() => {
+                    successMessage.style.display = "none";
+                }, 5000);
+
+                submitted = false;
+            }
+        };
+
+
+    </script>
+
+
+    <!-- Scroll top bar -->
+    <button id="scroll__top"><svg xmlns="http://www.w3.org/2000/svg" class="ionicon" viewBox="0 0 512 512">
+            <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="48"
+                d="M112 244l144-144 144 144M256 120v292" />
+        </svg></button>
+
+    <!-- All Script JS Plugins here  -->
+    <script src="assets/js/vendor/popper.js" defer="defer"></script>
+    <script src="assets/js/vendor/bootstrap.min.js" defer="defer"></script>
+    <script src="assets/js/plugins/swiper-bundle.min.js"></script>
+    <script src="assets/js/plugins/glightbox.min.js"></script>
+
+    <!-- Customscript js -->
+    <script src="assets/js/script.js"></script>
+    <script>
+        document.querySelectorAll(".apply-scroll").forEach(btn => {
+            btn.addEventListener("click", function (e) {
+                e.preventDefault();
+                const target = document.querySelector("#apply-form");
+
+                if (target) {
+                    const yOffset = -80; // navbar height
+                    const y = target.getBoundingClientRect().top + window.pageYOffset + yOffset;
+
+                    window.scrollTo({ top: y, behavior: "smooth" });
+                }
+            });
+        });
+    </script>
+
+
+
+</body>
+
+</html>
